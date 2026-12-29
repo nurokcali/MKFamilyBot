@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf8f4"><title>MK Family — Smart Order</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="brand"><div class="brandmark">MK<span>.</span></div><div><b>MK FAMILY</b><small>Smart Order 6.5 · Q</small></div></div><div class="header-end"><div class="status"><i></i><span id="health">Подключение…</span></div><a class="operator-link" href="/operator">Панель оператора <span>↗</span></a></div></header>
+<main class="layout">
+<aside class="intro">
+<div class="kicker"><span class="spark">✦</span> Умный выбор еды</div><h1>Что хочется<br>сегодня<span>?</span></h1><p>Расскажите о желаниях и бюджете. Сравним несколько наборов из 8 ресторанов MK Family, уложимся в бюджет и оформим тестовый заказ.</p>
+<section class="quick"><h2>Начать разговор</h2>
+<button class="quick-btn" data-text="Хочу азиатское на 2 человека, бюджет 10 000 ₸"><span class="q-icon">🥢</span><span><strong>Азиатский ужин</strong><small>На двоих · до 10 000 ₸</small></span><span class="arr">↗</span></button>
+<button class="quick-btn" data-text="маған екі адамға тамақ керек, 5000 теңге"><span class="q-icon">🍽️</span><span><strong>Екі адамға тамақ</strong><small>5 000 ₸ бюджет</small></span><span class="arr">↗</span></button>
+<button class="quick-btn" data-text="Нас 12 человек, офисный обед, бюджет 40000 ₸"><span class="q-icon">👥</span><span><strong>Обед для команды</strong><small>12 человек · 40 000 ₸</small></span><span class="arr">↗</span></button>
+<button class="quick-btn" data-text="Хочу десерты на двоих, бюджет 5000 ₸"><span class="q-icon">🍰</span><span><strong>Десерты на двоих</strong><small>До 5 000 ₸</small></span><span class="arr">↗</span></button>
+<button class="quick-btn" data-text="Нас 6, бюджет 30000 тенге, двое не едят мясо"><span class="q-icon">👥</span><span><strong>Заказ с предпочтениями</strong><small>6 гостей · 2 без мяса</small></span><span class="arr">↗</span></button>
+<button class="quick-btn" data-text="Хочу что-нибудь до 5000 ₸"><span class="q-icon">⚡</span><span><strong>Быстрый заказ</strong><small>До 5 000 ₸</small></span><span class="arr">↗</span></button></section>
+<div class="privacy"><span>ⓘ</span> Демо хакатона. Без реальных платежей и персональных данных.</div>
+</aside>
+<section class="chat"><div class="chat-head"><div class="avatar">MK<span>.</span></div><div class="chat-title"><b>MK Family · Консультант</b><small id="ai-status"><i></i> База меню · режим правил</small></div><div class="lang"><button data-lang="русский" class="active">RU</button><button data-lang="қазақша">KZ</button></div><button id="reset" class="icon-btn" title="Новый заказ" aria-label="Новый заказ">↻</button></div>
+<div class="messages" id="messages" role="log" aria-live="polite"><div class="dayline">Чат · Тестовый режим</div><div class="message bot"><div class="little-avatar">MK</div><div class="bubble">Здравствуйте! 👋 Что вам по вкусу? Могу сравнить блюда, рассказать о начинке или подобрать ужин по бюджету.<div class="time">сейчас</div></div></div></div>
+<div class="suggestions" id="suggestions"></div>
+<form id="composer"><label class="sr" for="msg">Сообщение</label><input id="msg" maxlength="1200" placeholder="Напишите, что хочется заказать…" autocomplete="off"><button id="voice" type="button" title="Записать тестовое голосовое" aria-label="Записать тестовое голосовое" hidden>🎙</button><button id="send" type="submit" aria-label="Отправить">➤</button></form>
+<div id="voice-status" class="chat-foot" hidden></div><div class="chat-foot">Цены из базы MK Family · Итог подтверждает оператор</div></section>
+<aside class="details"><section class="basket"><div class="section-head"><h2>Ваш заказ</h2><span id="basket-count" class="count">0</span></div><div id="basket-items" class="empty"><div class="empty-icon">🛍</div><strong>Корзина пока пуста</strong><p>Выбранные блюда появятся здесь после подтверждения.</p></div><div class="totals"><div><span>Блюда</span><b id="subtotal">0 ₸</b></div><div class="muted"><span>Доставка</span><span id="delivery">уточняется</span></div><div class="grand"><span>Итого</span><strong id="total">0 ₸</strong></div></div><div id="budgetLine" class="budget-line" hidden></div><div id="budget-progress" class="budget-progress" hidden><div id="budget-fill"></div></div><div class="rule"><b>Бесплатная доставка</b><span>От 7 000 ₸ по городу<br>От 15 000 ₸ за город</span></div></section>
+<section class="restaurants"><div class="section-head"><h2>Рестораны</h2><span class="count">8</span></div><div id="restaurant-list" class="rest-list">Загрузка…</div></section></aside>
+</main>
+<script src="/static/chat.js?v=65q3"></script></body></html>
